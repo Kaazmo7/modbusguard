@@ -1,5 +1,7 @@
 # ModbusGuard
 
+[![CI](https://github.com/Kaazmo7/modbusguard/actions/workflows/ci.yml/badge.svg)](https://github.com/Kaazmo7/modbusguard/actions/workflows/ci.yml)
+
 An ICS/OT security toolkit built around a from-scratch Modbus TCP protocol
 implementation: a deliberately-unauthenticated PLC simulator (a water-tank
 level controller), and an inline network security monitor that sits between
